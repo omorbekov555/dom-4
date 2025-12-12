@@ -1,0 +1,314 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff;
+}
+
+.wrapper {
+    width: 715px;
+    margin: auto;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+}
+
+header h1 {
+    font-size: 35px;
+    font-weight: 715;
+}
+
+header ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+header button {
+    background: black;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+}
+
+
+.banner {
+    display: flex;
+    justify-content: space-between;
+    margin: 60px 0;
+}
+
+.banner .text span {
+    font-size: 14px;
+    color: grey;
+}
+
+.banner .text h1 {
+    font-size: 55px;
+    font-weight: 900;
+    margin-top: 10px;
+}
+
+.banner p {
+    width: 300px;
+    margin: 20px 0;
+    color: grey;
+}
+
+.banner .arrows button {
+    width: 40px;
+    height: 40px;
+    border: none;
+    background: #eee;
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.images {
+    position: relative;
+}
+
+.images .small {
+    width: 260px;
+    border-radius: 10px;
+    position: absolute;
+    top: 120px;
+    left: -80px;
+}
+
+.images .big {
+    width: 350px;
+    border-radius: 10px;
+}
+
+
+.hleb {
+    text-align: center;
+    margin-top: 110px;
+}
+
+.hw img {
+    color: grey;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.class {
+    font-size: 50px;
+    font-weight: 900;
+    margin-bottom: 40px;
+}
+
+.feature-box {
+    display: flex;
+    justify-content: space-between;
+}
+
+.feature-item {
+    width: 30%;
+    padding: 30px;
+}
+
+.feature-item img {
+    width: 60px;
+    margin-bottom: 15px;
+}
+
+.feature-item h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.feature-item p {
+    color: grey;
+    font-size: 14px;
+}
+
+.special {
+    background: #ffd89b;
+    border-radius: 15px;
+}
+
+
+.video {
+    margin-top: 100px;
+    position: relative;
+}
+
+.video-bg {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.video-content {
+    position: absolute;
+    top: 30%;
+    left: 50px;
+    color: white;
+}
+
+.play {
+    width: 70px;
+    height: 70px;
+    background: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.video-content h1 {
+    font-size: 50px;
+    font-weight: 900;
+}
+
+.testimonials {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.testimonials h3 {
+    color: #888;
+}
+
+.testimonials h2 {
+    font-size: 42px;
+    font-weight: 800;
+}
+
+.test-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.test-card {
+    background: #fff;
+    padding: 25px;
+    width: 230px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.test-card img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.test-card p {
+    margin: 10px 0;
+}
+
+.stars {
+    color: #ffb44a;
+    font-size: 20px;
+}
+
+.test-card.highlight {
+    background: #f7c372;
+}
+
+
+
+.contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 80px 0;
+}
+
+.contact-img img {
+    width: 320px;
+    border-radius: 12px;
+}
+
+.contact-info h3 {
+    color: #888;
+}
+
+.contact-info h2 {
+    font-size: 38px;
+    font-weight: 800;
+}
+
+.contact-items {
+    margin: 20px 0;
+}
+
+.c-item {
+    margin-bottom: 15px;
+}
+
+.c-item span {
+    font-size: 26px;
+    font-weight: 700;
+    color: #f5b243;
+}
+
+
+footer {
+    background: #222;
+    color: #fff;
+    padding: 50px 0;
+    margin-top: 60px;
+}
+
+.footer-left {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.footer-cols {
+    display: flex;
+    gap: 60px;
+    margin-bottom: 25px;
+}
+
+footer h4 {
+    margin-bottom: 10px;
+}
+
+.copy {
+    font-size: 12px;
+    color: #bbb;
+}
+footer{
+    height: 500px;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+footer img {
+    list-style: none;
+}
+footer img{
+    background-color: #f5b243;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    padding: 10px;
+}
+footer p{
+    font-size: 16px;
+    font-weight: 400;
+}
+footer h1 {
+    font-size: 40px;
+    font-weight: 700px;
+}
